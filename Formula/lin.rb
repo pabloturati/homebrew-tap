@@ -6,23 +6,23 @@ class Lin < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.1/lin-darwin-arm64"
-      sha256 "8b5a285d3fbd0409b3de4db99e923a08144e68948d3d1c4771d2513b22f44f4c"
+      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.2/lin-darwin-arm64"
+      sha256 "a11a9bd5c3ac103260a57a8d99656704cad1822a21d36acefab480e84fd869aa"
     end
     on_intel do
-      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.1/lin-darwin-x64"
-      sha256 "d45ac9cf737ef3b0997c95e44fdfe2c88afbccb9dd3188db97934bcef4ba83ee"
+      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.2/lin-darwin-x64"
+      sha256 "a1565196d85b45aadab1c4f8220f09e71e86376557e1453786d277a9fc3251f4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.1/lin-linux-arm64"
-      sha256 "9aa4caa00040f3b903c3fe8fcf528232ed4cc45bd35dc9f80a2be4778f7255a6"
+      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.2/lin-linux-arm64"
+      sha256 "44e98d55fa3eccb551c94ceb7beb410b3220fef4a332e53bc3e5930f1f59481d"
     end
     on_intel do
-      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.1/lin-linux-x64"
-      sha256 "e69b3b480a80a5bf9c689441800ffc11394cfff8e24e674eec69f253df8a7ae9"
+      url "https://github.com/pabloturati/lin-cli/releases/download/v0.2.2/lin-linux-x64"
+      sha256 "9865c2c97c5370f9fceb7c4a0382ac332293f4d3dbe0915c248d97ca242dcd24"
     end
   end
 
