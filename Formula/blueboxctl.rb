@@ -6,7 +6,6 @@ class Blueboxctl < Formula
   sha256 "51d0cddbca5d141c26432d651caea29eab854960b2fa4235b3a4b9f774e4df22"
   license "Apache-2.0"
 
-  depends_on :macos
   depends_on "python@3.14"
 
   resource "requirements" do
