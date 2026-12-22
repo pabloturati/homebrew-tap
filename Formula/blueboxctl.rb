@@ -3,7 +3,6 @@ class Blueboxctl < Formula
   homepage "https://github.com/pabloturati/blueboxctl"
   url "https://github.com/pabloturati/blueboxctl/releases/download/v0.3.0rc1/blueboxctl-0.3.0rc1-py3-none-any.whl",
       using: :nounzip
-  version "0.3.0rc1"
   sha256 "1974996017b05305a3590401b3423076aac45e979aa02a4ec455debd6b4ae57a"
   license "Apache-2.0"
 
