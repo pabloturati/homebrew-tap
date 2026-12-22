@@ -1,15 +1,16 @@
 class Blueboxctl < Formula
   desc "Run one Python script on short-lived Google Cloud compute"
   homepage "https://github.com/pabloturati/blueboxctl"
-  url "https://github.com/pabloturati/blueboxctl/releases/download/v0.2.0/blueboxctl-0.2.0-py3-none-any.whl",
+  url "https://github.com/pabloturati/blueboxctl/releases/download/v0.3.0rc1/blueboxctl-0.3.0rc1-py3-none-any.whl",
       using: :nounzip
-  sha256 "51d0cddbca5d141c26432d651caea29eab854960b2fa4235b3a4b9f774e4df22"
+  version "0.3.0rc1"
+  sha256 "1974996017b05305a3590401b3423076aac45e979aa02a4ec455debd6b4ae57a"
   license "Apache-2.0"
 
   depends_on "python@3.14"
 
   resource "requirements" do
-    url "https://github.com/pabloturati/blueboxctl/releases/download/v0.2.0/requirements.txt",
+    url "https://github.com/pabloturati/blueboxctl/releases/download/v0.3.0rc1/requirements.txt",
         using: :nounzip
     sha256 "f63c23da8ffc9a34075e183eda5706562f1ee73e5021fc70dcfaadb5ad198ead"
   end
